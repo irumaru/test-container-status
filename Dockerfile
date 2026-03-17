@@ -18,4 +18,4 @@ FROM alpine:3.23.3
 WORKDIR /app
 COPY --from=builder /app/main /app/
 
-CMD ["/app/main"]
+ENTRYPOINT ["/app/main"]
