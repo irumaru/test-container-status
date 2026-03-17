@@ -7,7 +7,7 @@ FROM golang:1.26.1-alpine3.23 AS builder
 WORKDIR /app
 COPY . .
 
-RUN go build -o main main.go
+RUN go build -o main main.go && chmod +x main
 
 ##
 # app
