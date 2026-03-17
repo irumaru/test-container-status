@@ -1,4 +1,4 @@
-package testcontainerstatus
+package main
 
 import (
 	"flag"
